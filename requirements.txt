@@ -1,0 +1,13 @@
+torch
+torchvision
+timm
+xgboost
+scikit-learn
+gradio
+deep-translator
+Pillow
+numpy
+pandas
+mlflow
+albumentations
+shap
